@@ -1,6 +1,6 @@
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/love%20me.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/rose.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/sou.gif"><img align="0" src="https://github.com/graylin37/gray37/blob/main/teto.gif">
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/love%20me.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/rose.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/sou.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/angel.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blik.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkie-lesbian.gif">
 
- 
+ <img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies.gif"><img align="0" src="https://github.com/graylin37/gray37/blob/main/teto.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/walk.gif"><img align="0" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies%20(1)8.gif">
 
 
 
@@ -13,7 +13,7 @@ ________________________________________________________________________________
   
 ### 
 ___________________________________________________________________________________________________________________________________________
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/walk.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/angel.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blik.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkie-lesbian.gif"><img align="0" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies%20(1)8.gif">
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/angel.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blik.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkie-lesbian.gif">
 
  
 
