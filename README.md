@@ -4,7 +4,7 @@
 
 <img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies%20(1)8.gif">
 <img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies.gif">
-<img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/arkkk.gif" style="width: 30%; height: 30%;">
+<img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/arkkk.gif" style="width: 40%; height: 40%;">
 <img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/teto.gif">
 <img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/walk.gif">
 
