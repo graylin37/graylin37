@@ -1,9 +1,8 @@
 <img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor.gif">
 ___________________________________________________________________________________________________________________________________________
 
-                                                          𝙏𝙮𝙥𝙚 4, 𝙎𝙊4
-                                                          
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/aleph.gif" style="width: 80%; height: 80%;"> 𝙎𝙤𝙢𝙚𝙩𝙞𝙢𝙚𝙨 𝙞𝙩 𝙛𝙚𝙚𝙡𝙨 𝙖𝙨 𝙩𝙝𝙤𝙪𝙜𝙝 𝙄 𝙪𝙣𝙙𝙚𝙧𝙨𝙩𝙖𝙣𝙙 𝙣𝙚𝙞𝙩𝙝𝙚𝙧 𝙢𝙮𝙨𝙚𝙡𝙛 𝙣𝙤𝙧 𝙤𝙩𝙝𝙚𝙧 𝙥𝙚𝙤𝙥𝙡𝙚. 𝘼𝙣𝙙 𝙩𝙤 𝙩𝙧𝙪𝙡𝙮 𝙪𝙣𝙙𝙚𝙧𝙨𝙩𝙖𝙣𝙙 𝙨𝙤𝙢𝙚𝙤𝙣𝙚, 𝙖 𝙜𝙧𝙚𝙖𝙩 𝙙𝙚𝙖𝙡 𝙤𝙛 𝙚𝙛𝙛𝙤𝙧𝙩 𝙞𝙨 𝙧𝙚𝙦𝙪𝙞𝙧𝙚𝙙. 𝘽𝙪𝙩 𝙩𝙝𝙚𝙣 𝙄 𝙬𝙤𝙣𝙙𝙚𝙧: 𝙬𝙝𝙮 𝙗𝙤𝙩𝙝𝙚𝙧 𝙩𝙧𝙮𝙞𝙣𝙜, 𝙬𝙝𝙚𝙣 𝙮𝙤𝙪 𝙘𝙤𝙪𝙡𝙙 𝙨𝙞𝙢𝙥𝙡𝙮—𝙟𝙪𝙨𝙩 𝙪𝙣𝙙𝙚𝙧𝙨𝙩𝙖𝙣𝙙? 𝙒𝙝𝙖𝙩’𝙨 𝙜𝙤𝙞𝙣𝙜 𝙤𝙣 𝙞𝙣𝙨𝙞𝙙𝙚 𝙮𝙤𝙪𝙧 𝙝𝙚𝙖𝙙—𝙘𝙖𝙣 𝙄 𝙨𝙚𝙚 𝙞𝙩?
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor.gif">
+𝙎𝙤𝙢𝙚𝙩𝙞𝙢𝙚𝙨 𝙞𝙩 𝙛𝙚𝙚𝙡𝙨 𝙖𝙨 𝙩𝙝𝙤𝙪𝙜𝙝 𝙄 𝙪𝙣𝙙𝙚𝙧𝙨𝙩𝙖𝙣𝙙 𝙣𝙚𝙞𝙩𝙝𝙚𝙧 𝙢𝙮𝙨𝙚𝙡𝙛 𝙣𝙤𝙧 𝙤𝙩𝙝𝙚𝙧 𝙥𝙚𝙤𝙥𝙡𝙚. 𝘼𝙣𝙙 𝙩𝙤 𝙩𝙧𝙪𝙡𝙮 𝙪𝙣𝙙𝙚𝙧𝙨𝙩𝙖𝙣𝙙 𝙨𝙤𝙢𝙚𝙤𝙣𝙚, 𝙖 𝙜𝙧𝙚𝙖𝙩 𝙙𝙚𝙖𝙡 𝙤𝙛 𝙚𝙛𝙛𝙤𝙧𝙩 𝙞𝙨 𝙧𝙚𝙦𝙪𝙞𝙧𝙚𝙙. 𝘽𝙪𝙩 𝙩𝙝𝙚𝙣 𝙄 𝙬𝙤𝙣𝙙𝙚𝙧: 𝙬𝙝𝙮 𝙗𝙤𝙩𝙝𝙚𝙧 𝙩𝙧𝙮𝙞𝙣𝙜, 𝙬𝙝𝙚𝙣 𝙮𝙤𝙪 𝙘𝙤𝙪𝙡𝙙 𝙨𝙞𝙢𝙥𝙡𝙮—𝙟𝙪𝙨𝙩 𝙪𝙣𝙙𝙚𝙧𝙨𝙩𝙖𝙣𝙙? 𝙒𝙝𝙖𝙩’𝙨 𝙜𝙤𝙞𝙣𝙜 𝙤𝙣 𝙞𝙣𝙨𝙞𝙙𝙚 𝙮𝙤𝙪𝙧 𝙝𝙚𝙖𝙙—𝙘𝙖𝙣 𝙄 𝙨𝙚𝙚 𝙞𝙩?
                                  
 𝙅𝙪𝙨𝙩 𝙤𝙣𝙚 𝙥𝙚𝙧𝙨𝙤𝙣 𝙖𝙢𝙤𝙣𝙜 𝙢𝙖𝙣𝙮. 𝙄 𝙡𝙤𝙫𝙚 𝙩𝙤 𝙙𝙧𝙖𝙬 𝙖𝙣𝙙 𝙬𝙧𝙞𝙩𝙚 𝙗𝙚𝙖𝙪𝙩𝙞𝙛𝙪𝙡 𝙩𝙝𝙞𝙣𝙜𝙨. 𝙄 𝙖𝙢 𝙞𝙣𝙨𝙥𝙞𝙧𝙚𝙙 𝙗𝙮 𝙖𝙧𝙩, 𝙖𝙣𝙙 𝙄 𝙛𝙚𝙚𝙡 𝙢𝙤𝙨𝙩 𝙖𝙩 𝙚𝙖𝙨𝙚 𝙞𝙣 𝙩𝙝𝙖𝙩 𝙠𝙞𝙣𝙙 𝙤𝙛 𝙚𝙣𝙫𝙞𝙧𝙤𝙣𝙢𝙚𝙣𝙩. 𝙄 𝙖𝙢 𝙖𝙡𝙨𝙤 𝙞𝙣𝙨𝙥𝙞𝙧𝙚𝙙 𝙗𝙮 𝙥𝙚𝙤𝙥𝙡𝙚 𝙡𝙞𝙠𝙚 𝙩𝙝𝙖𝙩.
                                   
