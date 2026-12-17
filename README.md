@@ -1,4 +1,4 @@
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/love%20me.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/sou.gif">𝙗𝙧𝙖𝙞𝙙𝙚𝙙 𝙘𝙝𝙚𝙚𝙨𝙚<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/angel.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkie-lesbian.gif">
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/love%20me.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/sou.gif">    𝙗𝙧𝙖𝙞𝙙𝙚𝙙 𝙘𝙝𝙚𝙚𝙨𝙚<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/angel.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkie-lesbian.gif">
 
 
 ___________________________________________________________________________________________________________________________________________
