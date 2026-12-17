@@ -1,17 +1,6 @@
 <img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/love%20me.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/sou.gif"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/angel.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkie-lesbian.gif">
 
 
-
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies%20(1)8.gif">
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/blinkies.gif">
-<img align="center" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/arkkk.gif" style="width: 50%; height: 50%;">
-<img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/teto.gif">
-<img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/walk.gif">
-
-
-
-
-
 ___________________________________________________________________________________________________________________________________________
 
                                                           𝙏𝙮𝙥𝙚 4, 𝙎𝙊4
