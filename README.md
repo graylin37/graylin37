@@ -1,4 +1,4 @@
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/a7.gif" style="width: 80%; height: 80%;"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/d3b332ae4fb2591d12417ba8ec124ccc.jpg" style="width: 20%; height: 20%;">
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/a7.gif">
 
 ###
 _________________________________________________________________________________________________________________________________________
@@ -21,6 +21,7 @@ ________________________________________________________________________________
 
 ➶ ➴ 𝙉𝙤𝙩𝙖𝙗𝙡𝙚 𝙛𝙖𝙣𝙙𝙤𝙢𝙨 𝙄 𝙢𝙞𝙜𝙝𝙩 𝙩𝙤𝙪𝙘𝙝 𝙪𝙥𝙤𝙣: 𝘿𝙚𝙢𝙤𝙣 𝙎𝙡𝙖𝙮𝙚𝙧, 𝙅𝙤𝙅𝙤’𝙨 𝘽𝙞𝙯𝙖𝙧𝙧𝙚 𝘼𝙙𝙫𝙚𝙣𝙩𝙪𝙧𝙚, 𝙈𝙚𝙩𝙖𝙡 𝙁𝙖𝙢𝙞𝙡𝙮, 𝘽𝙖𝙣𝙜 𝘿𝙧𝙚𝙖𝙢, 𝙇𝙖𝙙𝙮 𝘽𝙪𝙜 𝙖𝙣𝙙 𝘾𝙖𝙩 𝙉𝙤𝙞𝙧, 𝙏𝙞𝙣𝙮 𝘽𝙪𝙣𝙣𝙮, 𝙎𝙤𝙣𝙞𝙘, 𝘼𝙫𝙖𝙩𝙖𝙧, 𝘾𝙤𝙤𝙠𝙞𝙚 𝙍𝙪𝙣, 𝙃𝙚𝙡𝙡𝙪𝙫𝙖 𝘽𝙤𝙨𝙨 (𝙖𝙣𝙙 𝙃𝙖𝙯𝙗𝙞𝙣 𝙃𝙤𝙩𝙚𝙡).
 
-
-
+###
+___________________________________________________________________________________________________________________________________________
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/d3b332ae4fb2591d12417ba8ec124ccc.jpg" style="width: 20%; height: 20%;"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor%20(2).gif">
 
