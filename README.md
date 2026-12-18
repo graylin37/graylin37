@@ -22,5 +22,5 @@ ________________________________________________________________________________
 
 ###
 ___________________________________________________________________________________________________________________________________________
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/d3b332ae4fb2591d12417ba8ec124ccc.jpg" style="width: 20%; height: 20%;"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor%20(2).gif">
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/d3b332ae4fb2591d12417ba8ec124ccc.jpg" style="width: 40%; height: 40%;"><img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/tenor%20(2).gif">
 
