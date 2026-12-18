@@ -1,5 +1,4 @@
-<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/a7.gif">
-<img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/d3b332ae4fb2591d12417ba8ec124ccc.jpg" style="width: 10%; height: 10%;">
+<img align="left" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/a7.gif"><img align="right" src="https://raw.githubusercontent.com/graylin37/gray37/refs/heads/main/d3b332ae4fb2591d12417ba8ec124ccc.jpg" style="width: 30%; height: 30%;">
 
 <h1 align="center">➶ ➴ 𝙥𝙡𝙨 𝙤𝙣𝙡𝙮 𝙬2𝙞, 𝙙𝙣𝙞, 𝙩𝙮𝙥𝙚 4/𝙨𝙤4.</h1>
 
